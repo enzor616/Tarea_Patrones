@@ -1,0 +1,5 @@
+target\PasarelaPago.class
+adapter\LegacyPayAdapter.class
+burga\pa1\ejercicio1_tarea\Ejercicio1_tarea.class
+adaptee\LegacyPaylib.class
+cliente\Tienda.class
